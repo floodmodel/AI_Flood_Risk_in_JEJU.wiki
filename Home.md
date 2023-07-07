@@ -21,7 +21,7 @@
 
 ## 연구 필요성
 * 제주도 지역특성을 반영한 AI 홍수위험도 평가 및 예측 기술 개발 필요
- ![](https://github.com/floodmodel/Flood_Risk_in_JEJU/blob/main/image/Figure1_%EC%97%B0%EA%B5%AC%ED%95%84%EC%9A%94%EC%84%B1.png)
+ ![](https://github.com/floodmodel/Flood_Risk_in_JEJU/blob/main/image/Figure1_%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%ED%95%84%EC%9A%94%EC%84%B1.png)
 
 
 
