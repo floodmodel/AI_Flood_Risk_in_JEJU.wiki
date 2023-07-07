@@ -19,8 +19,8 @@
 ### 4. 현행 홍수예보(특보)는 내륙 하천 주요지점(75개) 중심으로만 발령
 
 ## 제주도 재난 관리 현안 해결을 위한 연구 필요성
-### 제주도 지역특성을 반영한 AI 홍수위험도 평가 및 에측 기술 개발 필요
- ![](image/Figure1_필요성.jpg)
+### 제주도 지역특성을 반영한 AI 홍수위험도 평가 및 예측 기술 개발 필요
+ ![](https://github.com/floodmodel/Flood_Risk_in_JEJU/blob/main/image/Figure1_%ED%95%84%EC%9A%94%EC%84%B1.png)
 
 
 
