@@ -26,22 +26,6 @@
 ## 최종 목표
  ![](https://github.com/floodmodel/Flood_Risk_in_JEJU/blob/main/image/Figure2_%EB%AA%A9%ED%91%9C.png)
 
-## 연구수행방법(WBS연계도)
-* 제주 맞춤형 GRM 개선
-  - 기존 GRM 모형을 개선하여 
-  - 제주도에 많이 분포된 저류지 특성을 반형할 수 있는 유출모의 기능 개발 
-  - 현무암 및 간헐천 특성을 반영할 수 할 수 있는 유출모의 기능 개선
-* 제주 맞춤형 K-FRM 개선
-  - 내륙과 제주도 손상함수(Damage Function) 특성의 차이을 반영할 수 있도록 K-FRM 개선
-* 격자기반 AI 홍수위험도 평가 및 예측 기술 개발
-  - 격자기반(100X100m)의 AI 홍수위험도(침수유무, 피해유무) 평가 기술 개발
-  - 격자기반의 AI 홍수위험도(침수정도, 피해정도) 평가 기술 개발
-  - 격자기반의 AI 홍수위험도 예측 기술 개발
-* WBS 연계 기술 개발
-  - 제주 맞춤형 GRM, K-FRM 기술과 AI 홍수위험도 평가 및 예측 기술의 융합 
-  - AI 모형의 실무 활용을 위해 MLOps 기능 개발
- ![](https://github.com/floodmodel/Flood_Risk_in_JEJU/blob/main/image/Fig3_WBS.png)
-
 
 
   
