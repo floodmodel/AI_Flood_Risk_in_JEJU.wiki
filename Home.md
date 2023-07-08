@@ -26,6 +26,10 @@
 ## 최종 목표
  ![](https://github.com/floodmodel/Flood_Risk_in_JEJU/blob/main/image/Figure2_%EB%AA%A9%ED%91%9C.png)
 
+## 감사의 글
+*  본 연구는 한국건설기술연구원 주요사업(20230263-001)의 지원을 받아 수행되었습니다.
+* This research was supported by the KICT Research Program (Project No. 20230263-001).
+
 
 
   
